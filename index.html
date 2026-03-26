@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+            <div id="header">
+
+                <div id="topo">
+                    <button id="buttonx" onclick="volta()" >
+                        <i id="x" class="fa-solid fa-xmark fa-xl"></i>
+                    </button>
+                </div>
+
+            <ul id="menu-lista">
+
+                <li class="lista">
+                    <i class="fa-regular fa-house icons"></i>
+                    Home
+                </li>
+
+                <li class="lista">
+                    <i class="fa-regular fa-circle-question icons"></i>
+                    Ajuda
+                </li>
+
+                <li class="lista" onclick="seta()">Sobre nós
+                    <i class="fa-solid fa-angle-down icons" id="seta"></i>
+                </li>
+
+                <ul>
+                    <li class="list1">
+                        <i class="fa-solid fa-location-dot icons"></i>
+                        Local
+                    </li>
+
+                    <li class="list1">
+                        <i class="fa-solid fa-envelope icons"></i>
+                        Contato
+                    </li>
+
+                    <li class="list1">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Trabalhe Conosco
+                    </li>
+                </ul>
+
+                <li class="lista" id="Login">
+                    <i class="fa-solid fa-arrow-right-to-bracket icons"></i>
+                    Login
+                </li>
+
+            </ul>
+            </div>
+            <div id="main" onclick="volta2()">
+                <div id="cima" onscroll="">
+                    <button id="buttonmenu" onclick="Deslize(); event.stopPropagation();"><i id="menu" class="fa-solid fa-bars fa-2xl"></i></button>
+                </div>
+                <div id="anuncio">
+                    <div class="overlay">
+                    </div>
+                </div>
+                
+                <div id="circulos">
+                    <ul>
+                        <li class="items">
+                            <i class="fa-solid fa-newspaper fa-2xl" style="color: rgb(0, 0, 0);"></i>
+                            <p class="text">Lançamentos</p>
+                        </li>
+                        <li class="items">
+                            <i class="fa-solid fa-industry fa-2xl" style="color: rgb(0, 0, 0);"></i>
+                            <p class="text">Produtos</p>
+                        </li>
+                        <li class="items">
+                            <i class="fa-solid fa-globe fa-2xl" style="color: rgb(0, 0, 0);"></i>
+                            <p class="text">Lugares</p>
+                        </li>
+                        <li class="items">
+                            <i class="fa-solid fa-burger fa-2xl" style="color: rgb(0, 0, 0);"></i>
+                            <p class="text">Comidas</p>
+                        </li>
+                        <li class="items">
+                            <i class="fa-solid fa-cart-plus fa-2xl" style="color: rgb(0, 0, 0);"></i>
+                            <p class="text">Mercadorias</p>
+                        </li>
+                        <li class="items">
+                            <i class="fa-solid fa-kitchen-set fa-2xl" style="color: rgb(0, 0, 0);"></i>
+                            <p class="text">Utensilios</p>
+                        </li>
+                        <li class="items">
+                            <i class="fa-solid fa-ice-cream fa-2xl" style="color: rgb(0, 0, 0);"></i>
+                            <p class="text">Sobremesa</p>
+                        </li>
+                        <li class="items">
+                            <i class="fa-solid fa-shop fa-2xl" style="color: rgb(0, 0, 0);"></i>
+                            <p class="text">Lojas</p>
+                        </li>
+                    </ul>
+                    <div id="slide">
+                            <img class="imagem" src="Imagem1.png" alt="">
+                            <img class="imagem" src="Imagem2.png" alt="">
+                            <img class="imagem" src="Imagem3.jpg" alt="">
+                            <img class="imagem" src="Imagem4.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+    </div>
+</body>
+</html>
